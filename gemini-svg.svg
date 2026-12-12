@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09070d" />
+      <stop offset="50%" stop-color="#1a0912" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.28" />
+    </pattern>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ff003c" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <style>
+    .title {
+      font-family: 'Segoe UI', 'Arial Black', Impact, sans-serif;
+      font-weight: 900;
+      font-size: 86px;
+      letter-spacing: 8px;
+      text-anchor: middle;
+    }
+    .mono {
+      font-family: 'Consolas', 'Courier New', monospace;
+      letter-spacing: 3px;
+    }
+    .glitch-red {
+      fill: #ff003c;
+      opacity: 0.85;
+      animation: glitchRed 2.8s infinite steps(1);
+    }
+    .glitch-cyan {
+      fill: #00f0ff;
+      opacity: 0.85;
+      animation: glitchCyan 2.8s infinite steps(1);
+    }
+    .title-main {
+      fill: #fcee0a;
+      animation: flicker 4.5s infinite;
+    }
+    .beam {
+      animation: scanMove 4s linear infinite;
+    }
+    .blink {
+      animation: blinkAnim 1s steps(1) infinite;
+    }
+    .bar-fill {
+      animation: loadPulse 3.2s ease-in-out infinite;
+    }
+    .hud-pulse {
+      animation: hudBlink 2.2s ease-in-out infinite;
+    }
+
+    @keyframes glitchRed {
+      0%, 84%, 100% { transform: translate(0px, 0px); opacity: 0; }
+      85% { transform: translate(-5px, -2px); opacity: 0.9; }
+      87% { transform: translate(4px, 1px); opacity: 0.8; }
+      89% { transform: translate(-3px, 2px); opacity: 0.9; }
+      91% { transform: translate(0px, 0px); opacity: 0; }
+      95% { transform: translate(6px, -1px); opacity: 0.85; }
+      97% { transform: translate(0px, 0px); opacity: 0; }
+    }
+
+    @keyframes glitchCyan {
+      0%, 84%, 100% { transform: translate(0px, 0px); opacity: 0; }
+      85% { transform: translate(5px, 2px); opacity: 0.9; }
+      87% { transform: translate(-4px, -1px); opacity: 0.8; }
+      89% { transform: translate(3px, -2px); opacity: 0.9; }
+      91% { transform: translate(0px, 0px); opacity: 0; }
+      95% { transform: translate(-6px, 1px); opacity: 0.85; }
+      97% { transform: translate(0px, 0px); opacity: 0; }
+    }
+
+    @keyframes flicker {
+      0%, 19%, 21%, 63%, 65%, 100% { opacity: 1; }
+      20%, 64% { opacity: 0.78; }
+    }
+
+    @keyframes scanMove {
+      0% { transform: translateY(-70px); }
+      100% { transform: translateY(340px); }
+    }
+
+    @keyframes blinkAnim {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    @keyframes loadPulse {
+      0% { width: 40px; }
+      50% { width: 250px; }
+      100% { width: 40px; }
+    }
+
+    @keyframes hudBlink {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.45; }
+    }
+  </style>
+
+  
+  <rect width="1200" height="320" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" fill="url(#grid)" />
+
+  
+  <path d="M 28 16 L 1142 16 L 1184 58 L 1184 304 L 58 304 L 16 262 L 16 28 Z" fill="none" stroke="#ff003c" stroke-width="2.5" stroke-opacity="0.85" />
+  <path d="M 34 24 L 1138 24 L 1176 62 L 1176 296 L 62 296 L 24 258 L 24 34 Z" fill="none" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.35" />
+
+  
+  <polygon points="16,16 140,16 128,24 16,24" fill="#fcee0a" />
+  <polygon points="1060,296 1184,296 1184,304 1072,304" fill="#00f0ff" />
+
+  
+  <circle cx="48" cy="48" r="5" fill="#00f0ff" class="hud-pulse" />
+  <text x="64" y="53" fill="#00f0ff" font-size="13" class="mono">SYS.BOOT // ENICARTHAGE.NODE_504</text>
+  <text x="1148" y="53" fill="#ff003c" font-size="13" text-anchor="end" class="mono">NETRUNNER_OS v2.077 // ONLINE</text>
+
+  
+  <g fill="#fcee0a" opacity="0.85">
+    <polygon points="48,70 60,70 54,78 42,78" />
+    <polygon points="66,70 78,70 72,78 60,78" />
+    <polygon points="84,70 96,70 90,78 78,78" />
+    <polygon points="102,70 114,70 108,78 96,78" />
+  </g>
+
+  
+  <text x="600" y="176" class="title glitch-red">ILYES AOUADI</text>
+  <text x="600" y="176" class="title glitch-cyan">ILYES AOUADI</text>
+  <text x="600" y="176" class="title title-main">ILYES AOUADI</text>
+
+  
+  <rect x="300" y="198" width="600" height="28" fill="#ff003c" fill-opacity="0.16" stroke="#ff003c" stroke-width="1" />
+  <text x="600" y="217" fill="#00f0ff" font-size="15" font-weight="700" text-anchor="middle" class="mono">
+    INDUSTRIAL ENGINEERING // AI &amp; DATA SCIENCE
+  </text>
+
+  
+  <text x="52" y="274" fill="#fcee0a" font-size="14" class="mono">&gt; BREACH PROTOCOL: READY</text>
+  <rect x="308" y="261" width="10" height="15" fill="#fcee0a" class="blink" />
+
+  <text x="890" y="256" fill="#00f0ff" font-size="11" class="mono">NEURAL_LINK</text>
+  <rect x="890" y="264" width="254" height="10" fill="#1b1426" stroke="#00f0ff" stroke-width="1" />
+  <rect x="892" y="266" width="120" height="6" fill="#ff003c" class="bar-fill" />
+
+  
+  <rect x="0" y="0" width="1200" height="60" fill="url(#scanBeam)" class="beam" />
+  <rect width="1200" height="320" fill="url(#scanlines)" />
+</svg>
