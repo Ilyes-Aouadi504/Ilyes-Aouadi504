@@ -1,7 +1,9 @@
 ## Hi there 👋
 <div align="center">
   <!-- Update src to ./banner.gif or ./assets/banner.jpg to match your exact file path -->
-  <img src="./banner.jpg" alt="Ilyes Aouadi Cyberpunk Banner" width="100%" />
+  <p align="center">
+  <img src="gemini-svg.svg" alt="Ilyes Aouadi Cyberpunk Banner" width="100%">
+</p>
 
   <br />
 
@@ -29,7 +31,7 @@
 <table width="100%">
   <tr>
     <td align="center" valign="middle" width="210">
-      <img src="./assets/photo.jpg" alt="Ilyes Aouadi" width="180" />
+      <img src="1760895604036.png" alt="Ilyes Aouadi" width="180" />
       <br />
       <sub><b>ID:</b> <code>ILYES_AOUADI_504</code></sub><br />
       <sub><b>LOC:</b> <code>TUNIS // TN</code></sub>
