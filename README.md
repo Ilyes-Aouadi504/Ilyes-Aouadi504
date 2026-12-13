@@ -162,8 +162,7 @@ status:      Seeking Summer 2027 Internship</code></pre>
   </p>
 
   <p>
-    <img src=Uploading 004068b203d2a58df211da153752126f.gif
-&bg_color=0d0221&color=00f3ff&line=ff007f&point=fcee0a&area=true&hide_border=false" width="100%"  />
+    <img src=Uploading 004068b203d2a58df211da153752126f.gif/>
   </p>
 </div>
 
