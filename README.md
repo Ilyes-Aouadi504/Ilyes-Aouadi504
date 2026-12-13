@@ -1,4 +1,4 @@
-
+<img width="500" height="281" alt="004068b203d2a58df211da153752126f" src="https://github.com/user-attachments/assets/8916ebbf-6c2c-4ecc-8b14-756801e2a933" />
 <div align="center">
   <!-- Update src to ./banner.gif or ./assets/banner.jpg to match your exact file path -->
   <p align="center">
@@ -162,7 +162,8 @@ status:      Seeking Summer 2027 Internship</code></pre>
   </p>
 
   <p>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ilyes-Aouadi504](https://github.com/Ilyes-Aouadi504/Ilyes-Aouadi504/edit/main/README.md#L1C14&bg_color=0d0221&color=00f3ff&line=ff007f&point=fcee0a&area=true&hide_border=false" width="100%" alt="Activity Graph" />
+    <img src=Uploading 004068b203d2a58df211da153752126f.gif
+&bg_color=0d0221&color=00f3ff&line=ff007f&point=fcee0a&area=true&hide_border=false" width="100%"  />
   </p>
 </div>
 
