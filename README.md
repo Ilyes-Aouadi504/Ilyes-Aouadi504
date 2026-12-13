@@ -1,4 +1,4 @@
-## Hi there 👋
+
 <div align="center">
   <!-- Update src to ./banner.gif or ./assets/banner.jpg to match your exact file path -->
   <p align="center">
@@ -162,7 +162,7 @@ status:      Seeking Summer 2027 Internship</code></pre>
   </p>
 
   <p>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ilyes-Aouadi504&bg_color=0d0221&color=00f3ff&line=ff007f&point=fcee0a&area=true&hide_border=false" width="100%" alt="Activity Graph" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ilyes-Aouadi504](https://github.com/Ilyes-Aouadi504/Ilyes-Aouadi504/edit/main/README.md#L1C14&bg_color=0d0221&color=00f3ff&line=ff007f&point=fcee0a&area=true&hide_border=false" width="100%" alt="Activity Graph" />
   </p>
 </div>
 
