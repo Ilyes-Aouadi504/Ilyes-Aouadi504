@@ -1,4 +1,4 @@
-<img width="500" height="281" alt="004068b203d2a58df211da153752126f" src="https://github.com/user-attachments/assets/8916ebbf-6c2c-4ecc-8b14-756801e2a933" />
+
 <div align="center">
   <!-- Update src to ./banner.gif or ./assets/banner.jpg to match your exact file path -->
   <p align="center">
@@ -161,10 +161,11 @@ status:      Seeking Summer 2027 Internship</code></pre>
     <img src="https://streak-stats.demolab.com?user=Ilyes-Aouadi504&background=0D0221&border=FF007F&ring=00F3FF&fire=FCEE0A&currStreakLabel=00F3FF&sideLabels=FF007F&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8A8A9E" alt="GitHub Streak" />
   </p>
 
-  <p>
-    <img src=004068b203d2a58df211da153752126f.gif alt="just a gif" width="100%"/>
+<p>
+    <img src="004068b203d2a58df211da153752126f.gif" alt="just a gif" width="100%" />
   </p>
 </div>
+
 
 ---
 
